@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home - User UI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #f4f6f8;
+        }
+        h1 {
+            color: #333;
+        }
+        form {
+            margin-top: 30px;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to User Management UI</h1>
+    <p>Click the button below to view all registered users.</p>
+
+    <form action="/showUsers" method="get">
+        <button type="submit">Show Users</button>
+    </form>
+	
+	
+	<br><br>
+	<h1>Product UI</h1>
+	<p>Click the button below to view all products.</p>
+
+	<form action="/Prodi" method="get">
+	    <button type="submit">Show Products</button>
+	</form>
+
+	
+	
+
+</body>
+</html>
